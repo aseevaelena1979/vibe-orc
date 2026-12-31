@@ -1,0 +1,27 @@
+.amber{--x:55%;--y:65%;--col:255,112,47;--tint:#ffb28c}
+.islist .projects{max-height:54svh;overflow:auto}
+.islist .projects .star{padding-block:clamp(9px,1.7vh,20px)}
+dialog:has(.mk){background:radial-gradient(ellipse at top left,#38212d,transparent 60%),#0b1325}
+dialog:has(.mk) #page{padding:3% 5% 5%}
+.mk{--gold:#ffc69b}
+.mk h2{margin:5px 0 16px;font:italic clamp(38px,5vw,60px)/1.1 Georgia}
+.shelf,.shots{display:flex;justify-content:space-between}
+.shelf{border-block:1px solid var(--rule);padding:14px 0;gap:5px}
+.shelf button{display:flex;align-items:center;gap:9px;font-size:clamp(13px,1.5vw,17px)}
+.shelf img{width:clamp(40px,5vw,60px);aspect-ratio:1;object-fit:cover;border-radius:50%;object-position:50% 62%;padding:3px;border:1px solid transparent}
+.mk [aria-pressed=true],.mk button:hover,summary{color:var(--gold)}
+.mk [aria-pressed=true] img{border-color:currentColor}
+.spread{margin-top:24px;display:grid;grid-template-columns:42% 1fr;gap:5%}
+.dish{display:block;width:100%;border-radius:12px}
+.shots{margin:12px 0;font-size:14px}
+.mk h3{font:normal clamp(28px,3.2vw,40px)/1.1 Georgia;margin:0}
+.mk blockquote{margin:20px 0;padding-left:18px;border-left:2px solid #e79766;font:italic 20px/1.4 Georgia}
+.mk cite{display:block;color:var(--gold);font:15px 'Segoe UI';margin-top:7px}
+.mk summary{cursor:pointer;padding:14px 0;border-top:1px solid var(--rule)}
+@media(max-width:850px){.shelf button{flex-direction:column;font-size:clamp(10px,2.7vw,14px)}.shelf img{width:min(14vw,58px)}.islist .projects .desc{display:none}}
+@media(max-width:700px){.amber{--x:70%;--y:23%}#space:not(.islist) .amber .label{max-width:48vw}.spread{display:block;margin-top:16px}.dish{height:32svh;object-fit:contain;background:#06091677}.mk h3{margin-top:18px}.mk small{font-size:10px}.shelf{gap:2px}.mk .shelf button{letter-spacing:-.2px}.mk{padding-top:10px}}
+@media(max-height:780px){.amber .desc{display:none}.islist .projects .desc{display:none}}
+
+.shelf{display:grid;grid-template-columns:repeat(6,1fr)}
+.shelf button{flex-direction:column}
+@media(max-width:550px){.shelf{grid-template-columns:repeat(3,1fr);row-gap:10px}.mk .shelf button{font-size:13px;gap:3px}}
